@@ -1,0 +1,9 @@
+[package]
+name = "tokio-postgres-pool"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pool = { workspace = true }
+tokio = { version = "1.52.3", features = ["rt"] }
+tokio-postgres = "0.7.17"
